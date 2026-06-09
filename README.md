@@ -2,6 +2,8 @@
 
 Transform low-quality microphone audio into studio-grade voice-over quality — entirely in your browser, no backend required.
 
+> **[Try the live demo →](https://voice-enhancer.netlify.app/)**
+
 ## Quick Start
 
 ```bash
