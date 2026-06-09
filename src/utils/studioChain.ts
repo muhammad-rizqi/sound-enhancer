@@ -1,7 +1,7 @@
 import type { StudioSettings } from '../types'
 
 export function createStudioChain(
-  ctx: AudioContext,
+  ctx: BaseAudioContext,
   source: AudioNode,
   settings: StudioSettings,
 ): AudioNode {

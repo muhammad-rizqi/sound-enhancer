@@ -11,8 +11,6 @@ export function AudioInput({ onAudio, disabled }: AudioInputProps) {
   const [dragOver, setDragOver] = useState(false)
   const fileInputRef = useRef<HTMLInputElement>(null)
   const recorder = useRecorder()
-  const [recordedBlob, setRecordedBlob] = useState<Blob | null>(null)
-
   const handleFiles = useCallback((files: FileList | null) => {
     if (!files || files.length === 0) return
     const file = files[0]
@@ -29,7 +27,6 @@ export function AudioInput({ onAudio, disabled }: AudioInputProps) {
     if (recorder.isRecording) {
       const blob = await recorder.stop()
       if (blob) {
-        setRecordedBlob(blob)
         onAudio(blob, 'recording.webm')
       }
     } else {
